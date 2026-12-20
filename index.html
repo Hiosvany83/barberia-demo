@@ -1,74 +1,314 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Barbería El Corte Fino — Santa Fe, Playa (DEMO)</title>
-<meta name="description" content="Página web para barberías en Cuba: servicios con precios, horarios y reserva de turnos por WhatsApp en un solo enlace. Demo de ejemplo: así quedaría la página de tu barbería.">
-<meta property="og:title" content="Barbería El Corte Fino — Estilo que se nota">
-<meta property="og:description" content="Cortes, degradados y barba en Santa Fe, Playa. Reserva tu turno por WhatsApp.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barbería en Hialeah, Miami — Servicios y precios | El Corte Fino (demo)</title>
+<meta name="description" content="Plantilla demo para barbería en Hialeah, Miami: corte clásico $30, degradado $35, corte + barba $50 (precios demo en USD), horarios y reserva por WhatsApp por servicio.">
+<meta name="theme-color" content="#101014">
 <meta property="og:type" content="website">
+<meta property="og:title" content="Barbería El Corte Fino — Hialeah, Miami (demo)">
+<meta property="og:description" content="Servicios con precios en USD, horarios y reserva por WhatsApp. Plantilla demo: así quedaría la web de tu barbería.">
+<meta property="og:url" content="https://hiosvany83.github.io/barberia-demo/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101014'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='32' font-weight='900' fill='%23e8b34b' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BarberShop","name":"Barbería El Corte Fino (demo)","slogan":"Estilo que se nota","address":{"@type":"PostalAddress","addressLocality":"Santa Fe, Playa, La Habana","addressCountry":"CU"},"openingHours":"Mo-Sa 09:00-19:00"}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "BarberShop",
+    "HairSalon"
+   ],
+   "@id": "https://hiosvany83.github.io/barberia-demo/#business",
+   "name": "Barbería El Corte Fino (demo)",
+   "description": "Plantilla demo de página web para barbería en Hialeah, Miami: servicios con precios en USD, horarios y reserva por WhatsApp. Negocio, precios y datos de ejemplo.",
+   "url": "https://hiosvany83.github.io/barberia-demo/",
+   "telephone": "+1-305-555-0123",
+   "priceRange": "$$",
+   "currenciesAccepted": "USD",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Hialeah",
+    "addressRegion": "FL",
+    "addressCountry": "US"
+   },
+   "areaServed": [
+    "Hialeah",
+    "Miami"
+   ],
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+     ],
+     "opens": "09:00",
+     "closes": "20:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "Saturday",
+     "opens": "09:00",
+     "closes": "19:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "Sunday",
+     "opens": "10:00",
+     "closes": "16:00"
+    }
+   ],
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servicios (precios demo en USD)",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": 30,
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Corte clásico",
+       "description": "Corte a tijera y máquina, lavado y acabado. 40 min aprox."
+      }
+     },
+     {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": 35,
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Degradado / fade",
+       "description": "Bajo, medio o alto, con perfilado de contornos. 45 min aprox."
+      }
+     },
+     {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": 50,
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Corte + barba",
+       "description": "El servicio completo: corte, arreglo de barba y toalla caliente. 70 min aprox."
+      }
+     },
+     {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": 25,
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Arreglo de barba",
+       "description": "Perfilado, navaja y acabado con producto. 30 min aprox."
+      }
+     },
+     {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": 45,
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Diseño / freestyle",
+       "description": "Líneas y diseño según la foto que traigas. 60 min aprox."
+      }
+     },
+     {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": 25,
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Corte infantil",
+       "description": "Para menores de 12 años, con paciencia. 30 min aprox."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Necesito cita o puedo llegar sin avisar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En esta plantilla de ejemplo se aceptan citas por WhatsApp y clientes por orden de llegada según disponibilidad. En la versión real se escribe la regla verdadera de tu barbería."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta un corte en Hialeah?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En esta demo los precios de ejemplo van de $25 a $50 según el servicio: corte clásico $30, degradado $35 y corte + barba $50. Son precios demo para mostrar el formato; se sustituyen por tu lista real."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto dura el servicio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Entre 30 y 70 minutos según el servicio. La duración aproximada aparece junto a cada servicio en la lista de precios."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Atienden en español?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí: esta plantilla está pensada para negocios de Hialeah y Miami que atienden en español (y en inglés si tu equipo lo ofrece). El texto se ajusta a tu negocio real."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo reservo por WhatsApp?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Toca «Reservar» junto al servicio que quieres. Se abre WhatsApp con el mensaje ya escrito con el servicio y su precio; solo tienes que enviarlo y esperar confirmación."
+     }
+    }
+   ]
+  }
+ ]
+}
 </script>
 <style>
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; background:#0d0d0f; color:#ece7dd; }
-  .demo-bar { background:#c9a227; color:#111; text-align:center; font-size:13px; font-weight:700; padding:9px 12px; letter-spacing:.4px; }
-  header { text-align:center; padding:40px 20px 30px; background:radial-gradient(ellipse at top, #26221a 0%, #0d0d0f 65%); border-bottom:1px solid #2a2618; }
-  header .icon { font-size:46px; }
-  header h1 { font-family: Georgia, 'Times New Roman', serif; font-size:32px; letter-spacing:1px; color:#f4ead0; margin:10px 0 4px; }
-  header .gold { color:#c9a227; }
-  header .lema { font-style:italic; color:#c9a227; font-size:17px; letter-spacing:2px; text-transform:uppercase; }
-  .info { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:18px; font-size:13.5px; }
-  .info span { border:1px solid #3a3423; background:#171712; padding:7px 13px; border-radius:999px; }
-  main { max-width:640px; margin:0 auto; padding:24px 16px 44px; }
-  h2 { font-family: Georgia, serif; font-size:21px; color:#f4ead0; margin:30px 0 14px; text-align:center; letter-spacing:1px; }
-  h2::after { content:""; display:block; width:56px; height:2px; background:#c9a227; margin:9px auto 0; }
-  .service { display:flex; justify-content:space-between; align-items:baseline; background:#16161a; border:1px solid #26261f; border-radius:12px; padding:15px 17px; margin-bottom:9px; }
-  .service .name { font-weight:600; font-size:16.5px; }
-  .service .desc { font-size:13px; color:#9b927e; margin-top:2px; }
-  .service .price { font-weight:700; color:#c9a227; white-space:nowrap; margin-left:14px; font-size:16px; }
-  .why { background:#16161a; border:1px solid #26261f; border-radius:14px; padding:18px 20px; }
-  .why div { padding:9px 0; font-size:15.5px; line-height:1.45; }
-  .why div + div { border-top:1px dashed #2c2c24; }
-  .why b { color:#c9a227; }
-  .cta { display:block; text-align:center; background:#25d366; color:#fff; font-weight:700; font-size:19px; text-decoration:none; padding:17px; border-radius:14px; margin-top:32px; box-shadow:0 4px 18px rgba(37,211,102,.35); }
-  .note { text-align:center; color:#9b927e; font-size:13.5px; margin-top:16px; line-height:1.55; }
-  footer { text-align:center; font-size:12px; color:#6f695a; padding:0 16px 30px; }
+:root{--bg:#101014;--card:#191922;--line:#2b2b38;--ink:#f3efe4;--muted:#b9b2a0;--gold:#e8b34b;--wa:#25d366;--wa-ink:#062b16}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:var(--gold)} :focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
+.demo-bar{background:var(--gold);color:#171205;text-align:center;font-weight:700;font-size:.86rem;padding:.55rem 1rem}
+.hero{position:relative;overflow:hidden;text-align:center;padding:4.2rem 1.25rem 3.2rem;background:radial-gradient(ellipse at 50% -10%,#33270f 0%,var(--bg) 62%)}
+/* Poste de barbero animado solo con CSS (transform) */
+.pole{position:absolute;top:0;bottom:0;width:26px;overflow:hidden;opacity:.85}
+.pole.left{left:14px} .pole.right{right:14px}
+.pole::before{content:"";position:absolute;left:0;right:0;top:-60%;height:220%;
+ background:repeating-linear-gradient(45deg,#c0392b 0 18px,#f3efe4 18px 36px,#2456a6 36px 54px,#f3efe4 54px 72px);
+ animation:pole-move 7s linear infinite}
+@keyframes pole-move{to{transform:translateY(102px)}}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;color:var(--gold);font-weight:700}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.1rem,7vw,3.6rem);line-height:1.08;margin:.6rem auto .7rem;max-width:16ch}
+.hero p.lead{color:var(--muted);max-width:52ch;margin:0 auto 1.4rem}
+.badges{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;list-style:none;margin-bottom:1.6rem}
+.badges li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.35rem .85rem;font-size:.86rem}
+.btn{display:inline-block;text-decoration:none;font-weight:800;border-radius:999px;padding:.7rem 1.35rem}
+.btn-wa{background:var(--wa);color:var(--wa-ink)} .btn-wa:hover{filter:brightness(1.08)}
+.btn-ghost{border:1px solid var(--line);color:var(--ink)}
+main{max-width:820px;margin:0 auto;padding:0 1.1rem 3.5rem}
+section{margin-top:2.8rem}
+h2{font-family:Georgia,serif;font-size:1.65rem;text-align:center}
+h2::after{content:"";display:block;width:56px;height:3px;background:var(--gold);margin:.55rem auto 0;border-radius:2px}
+.section-note{text-align:center;color:var(--muted);margin:.7rem auto 1.3rem;max-width:56ch;font-size:.94rem}
+.service{display:flex;justify-content:space-between;gap:1rem;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1rem 1.1rem;margin-bottom:.7rem;transition:transform .25s ease,border-color .25s ease}
+.service:hover{transform:translateY(-2px);border-color:var(--gold)}
+.service h3{font-size:1.06rem} .service p{color:var(--muted);font-size:.92rem}
+.svc-side{text-align:right;flex:none} .price{font-size:1.35rem;font-weight:900;color:var(--gold)!important}
+.price span{font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.svc-side .btn{padding:.45rem 1rem;font-size:.9rem;margin-top:.3rem}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+th,td{text-align:left;padding:.85rem 1.1rem;border-bottom:1px solid var(--line)} tr:last-child th,tr:last-child td{border-bottom:0}
+td{text-align:right;color:var(--muted)}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.8rem}
+.why article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.1rem}
+.why h3{color:var(--gold);font-size:1rem;margin-bottom:.35rem} .why p{color:var(--muted);font-size:.93rem}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.95rem 1.1rem;margin-bottom:.6rem}
+summary{font-weight:700;cursor:pointer} details p{color:var(--muted);margin-top:.5rem;font-size:.95rem}
+.cta{text-align:center;background:linear-gradient(160deg,#221a0c,var(--card));border:1px solid var(--line);border-radius:20px;padding:2rem 1.2rem}
+footer{text-align:center;color:var(--muted);font-size:.86rem;padding:2rem 1rem 2.6rem;border-top:1px solid var(--line)}
+@media (max-width:560px){.service{align-items:flex-start}.pole{display:none}}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto} *,*::before,*::after{animation:none!important;transition:none!important}
+}
 </style>
 </head>
 <body>
-<div class="demo-bar">💈 DEMO DE EJEMPLO — Así quedaría la página web de tu barbería: servicios, precios y turnos por WhatsApp en un solo enlace.</div>
-<header>
-  <div class="icon">✂️</div>
-  <h1>Barbería <span class="gold">El Corte Fino</span></h1>
-  <p class="lema">Estilo que se nota</p>
-  <div class="info">
-    <span>🕘 Lun–Sáb · 9:00 a. m. – 7:00 p. m.</span>
-    <span>📍 Santa Fe, Playa</span>
-    <span>📋 Por turnos y por orden de llegada</span>
-  </div>
+<p class="demo-bar">DEMO DE EJEMPLO — Negocio, precios y teléfono ficticios. Así quedaría la web de tu barbería en Miami.</p>
+<header class="hero">
+  <span class="pole left" aria-hidden="true"></span><span class="pole right" aria-hidden="true"></span>
+  <p class="eyebrow">Barbería · Hialeah, Miami</p>
+  <h1>El Corte Fino</h1>
+  <p class="lead">Cortes, degradados y barba en Hialeah. Mira los servicios con precios, elige el tuyo y reserva por WhatsApp en un toque: el mensaje ya va escrito.</p>
+  <ul class="badges"><li>Lun–Vie 9 a. m.–8 p. m.</li><li>Hialeah, FL</li><li>Atención en español</li><li>Cita o por orden de llegada</li></ul>
+  <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%20un%20turno%20en%20la%20barber%C3%ADa.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+  <a class="btn btn-ghost" href="#servicios">Ver servicios y precios</a>
 </header>
 <main>
-  <h2>NUESTROS SERVICIOS</h2>
-  <div class="service"><div><div class="name">Corte clásico</div><div class="desc">El de siempre, limpio y preciso</div></div><div class="price">300 CUP</div></div>
-  <div class="service"><div><div class="name">Degradado / fade</div><div class="desc">Bajo, medio o alto — al detalle</div></div><div class="price">400 CUP</div></div>
-  <div class="service"><div><div class="name">Corte + barba</div><div class="desc">El servicio completo, con toalla caliente</div></div><div class="price">600 CUP</div></div>
-  <div class="service"><div><div class="name">Diseño / freestyle</div><div class="desc">Líneas, figuras y el diseño que traigas en foto</div></div><div class="price">700 CUP</div></div>
-  <div class="service"><div><div class="name">Arreglo de barba</div><div class="desc">Perfilado y navaja, acabado prolijo</div></div><div class="price">250 CUP</div></div>
-  <div class="service"><div><div class="name">Corte infantil</div><div class="desc">Para los más pequeños, con paciencia</div></div><div class="price">250 CUP</div></div>
-
-  <h2>POR QUÉ NOSOTROS</h2>
-  <div class="why">
-    <div><b>✦ Barberos con experiencia</b> — años de oficio y dominio de todos los estilos, del clásico al freestyle.</div>
-    <div><b>✦ Higiene primero</b> — navajas nuevas por cliente y herramientas desinfectadas en cada servicio.</div>
-    <div><b>✦ Buen ambiente</b> — música, aire acondicionado y trato de barrio: aquí se viene a relajarse.</div>
-  </div>
-
-  <a class="cta" href="#">📲 Reservar tu turno</a>
-  <p class="note">Toca el botón y reserva por WhatsApp — te confirmamos el turno al momento.<br>También atendemos por orden de llegada.</p>
+  <section id="servicios" aria-labelledby="h-servicios">
+    <h2 id="h-servicios">Servicios y precios</h2>
+    <p class="section-note">Precios de ejemplo en USD para mostrar el formato. En tu web van tu lista real y tu número de WhatsApp real.</p>
+        <article class="service">
+          <div><h3>Corte clásico</h3><p>Corte a tijera y máquina, lavado y acabado. 40 min aprox.</p></div>
+          <div class="svc-side"><p class="price">$30 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%3A%20Corte%20cl%C3%A1sico%20%28%2430%2C%20precio%20demo%29.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Reservar Corte clásico por WhatsApp">Reservar</a></div>
+        </article>
+        <article class="service">
+          <div><h3>Degradado / fade</h3><p>Bajo, medio o alto, con perfilado de contornos. 45 min aprox.</p></div>
+          <div class="svc-side"><p class="price">$35 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%3A%20Degradado%20/%20fade%20%28%2435%2C%20precio%20demo%29.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Reservar Degradado / fade por WhatsApp">Reservar</a></div>
+        </article>
+        <article class="service">
+          <div><h3>Corte + barba</h3><p>El servicio completo: corte, arreglo de barba y toalla caliente. 70 min aprox.</p></div>
+          <div class="svc-side"><p class="price">$50 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%3A%20Corte%20%2B%20barba%20%28%2450%2C%20precio%20demo%29.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Reservar Corte + barba por WhatsApp">Reservar</a></div>
+        </article>
+        <article class="service">
+          <div><h3>Arreglo de barba</h3><p>Perfilado, navaja y acabado con producto. 30 min aprox.</p></div>
+          <div class="svc-side"><p class="price">$25 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%3A%20Arreglo%20de%20barba%20%28%2425%2C%20precio%20demo%29.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Reservar Arreglo de barba por WhatsApp">Reservar</a></div>
+        </article>
+        <article class="service">
+          <div><h3>Diseño / freestyle</h3><p>Líneas y diseño según la foto que traigas. 60 min aprox.</p></div>
+          <div class="svc-side"><p class="price">$45 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%3A%20Dise%C3%B1o%20/%20freestyle%20%28%2445%2C%20precio%20demo%29.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Reservar Diseño / freestyle por WhatsApp">Reservar</a></div>
+        </article>
+        <article class="service">
+          <div><h3>Corte infantil</h3><p>Para menores de 12 años, con paciencia. 30 min aprox.</p></div>
+          <div class="svc-side"><p class="price">$25 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%3A%20Corte%20infantil%20%28%2425%2C%20precio%20demo%29.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Reservar Corte infantil por WhatsApp">Reservar</a></div>
+        </article>
+  </section>
+  <section aria-labelledby="h-horarios">
+    <h2 id="h-horarios">Horarios</h2>
+    <p class="section-note">Horario de ejemplo. La plantilla muestra el horario real de tu negocio, igual en la página y en los datos para Google.</p>
+    <table><caption class="section-note">Horario semanal de ejemplo</caption><tbody>
+          <tr><th scope="row">Lunes a viernes</th><td>9:00 a. m. – 8:00 p. m.</td></tr>
+          <tr><th scope="row">Sábado</th><td>9:00 a. m. – 7:00 p. m.</td></tr>
+          <tr><th scope="row">Domingo</th><td>10:00 a. m. – 4:00 p. m.</td></tr>
+    </tbody></table>
+  </section>
+  <section aria-labelledby="h-porque">
+    <h2 id="h-porque">Por qué esta plantilla</h2>
+    <p class="section-note">Sin reseñas ni cifras inventadas: esto es lo que la página hace por tu negocio.</p>
+    <div class="why">
+      <article><h3>Precios legibles</h3><p>Servicios y precios en texto, no en una foto: los leen tus clientes, Google y las respuestas de IA.</p></article>
+      <article><h3>Reserva por servicio</h3><p>Cada botón abre WhatsApp con el servicio y el precio ya escritos. Sabes qué quiere el cliente antes de responder.</p></article>
+      <article><h3>Un solo enlace</h3><p>Para tu ficha de Google, Instagram y WhatsApp. Sin pagar hosting: la página es un archivo ligero.</p></article>
+    </div>
+  </section>
+  <section aria-labelledby="h-faq">
+    <h2 id="h-faq">Preguntas frecuentes</h2>
+    <p class="section-note">Las preguntas que un cliente hace antes de reservar, respondidas en la página.</p>
+        <details><summary>¿Necesito cita o puedo llegar sin avisar?</summary><p>En esta plantilla de ejemplo se aceptan citas por WhatsApp y clientes por orden de llegada según disponibilidad. En la versión real se escribe la regla verdadera de tu barbería.</p></details>
+        <details><summary>¿Cuánto cuesta un corte en Hialeah?</summary><p>En esta demo los precios de ejemplo van de $25 a $50 según el servicio: corte clásico $30, degradado $35 y corte + barba $50. Son precios demo para mostrar el formato; se sustituyen por tu lista real.</p></details>
+        <details><summary>¿Cuánto dura el servicio?</summary><p>Entre 30 y 70 minutos según el servicio. La duración aproximada aparece junto a cada servicio en la lista de precios.</p></details>
+        <details><summary>¿Atienden en español?</summary><p>Sí: esta plantilla está pensada para negocios de Hialeah y Miami que atienden en español (y en inglés si tu equipo lo ofrece). El texto se ajusta a tu negocio real.</p></details>
+        <details><summary>¿Cómo reservo por WhatsApp?</summary><p>Toca «Reservar» junto al servicio que quieres. Se abre WhatsApp con el mensaje ya escrito con el servicio y su precio; solo tienes que enviarlo y esperar confirmación.</p></details>
+  </section>
+  <section class="cta" aria-labelledby="h-cta">
+    <h2 id="h-cta">¿Quieres una web así para tu barbería?</h2>
+    <p class="section-note">Con tu nombre, tus precios, tus fotos y tu WhatsApp. Mira la oferta y las demás plantillas en HaPpy Web.</p>
+    <a class="btn btn-wa" href="https://hiosvany83.github.io/happy-web/" target="_blank" rel="noopener">Ver HaPpy Web</a>
+  </section>
 </main>
-<footer>Página de ejemplo · Negocio, precios y datos ficticios, solo para mostrar el formato.</footer>
+<footer>
+  <p>Plantilla demo de <a href="https://hiosvany83.github.io/happy-web/">HaPpy Web</a>. Negocio, precios, horarios y teléfono (555) de ejemplo; se sustituyen por los datos reales de tu barbería.</p>
+</footer>
 </body>
 </html>
