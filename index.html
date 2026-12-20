@@ -209,9 +209,9 @@ h2::after{content:"";display:block;width:56px;height:3px;background:var(--gold);
 .service{display:flex;justify-content:space-between;gap:1rem;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1rem 1.1rem;margin-bottom:.7rem;transition:transform .25s ease,border-color .25s ease}
 .service:hover{transform:translateY(-2px);border-color:var(--gold)}
 .service h3{font-size:1.06rem} .service p{color:var(--muted);font-size:.92rem}
-.svc-side{text-align:right;flex:none} .price{font-size:1.35rem;font-weight:900;color:var(--gold)!important}
+.price{text-align:right;flex:none;font-size:1.35rem;font-weight:900;color:var(--gold)!important}
 .price span{font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.svc-side .btn{padding:.45rem 1rem;font-size:.9rem;margin-top:.3rem}
+.service .btn{padding:.45rem 1rem;font-size:.9rem;flex:none}
 table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 th,td{text-align:left;padding:.85rem 1.1rem;border-bottom:1px solid var(--line)} tr:last-child th,tr:last-child td{border-bottom:0}
 td{text-align:right;color:var(--muted)}
@@ -245,33 +245,33 @@ footer{text-align:center;color:var(--muted);font-size:.86rem;padding:2rem 1rem 2
     <p class="section-note">Precios de ejemplo en USD para mostrar el formato. En tu web van tu lista real y tu número de WhatsApp real.</p>
         <article class="service">
           <div><h3>Corte clásico</h3><p>Corte a tijera y máquina, lavado y acabado. 40 min aprox.</p></div>
-          <div class="svc-side"><p class="price">$30 <span>USD · demo</span></p>
-          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%3A%20Corte%20cl%C3%A1sico%20%28%2430%2C%20precio%20demo%29.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Reservar Corte clásico por WhatsApp">Reservar</a></div>
+          <p class="price">$30 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%3A%20Corte%20cl%C3%A1sico%20%28%2430%2C%20precio%20demo%29.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Reservar Corte clásico por WhatsApp">Reservar</a>
         </article>
         <article class="service">
           <div><h3>Degradado / fade</h3><p>Bajo, medio o alto, con perfilado de contornos. 45 min aprox.</p></div>
-          <div class="svc-side"><p class="price">$35 <span>USD · demo</span></p>
-          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%3A%20Degradado%20/%20fade%20%28%2435%2C%20precio%20demo%29.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Reservar Degradado / fade por WhatsApp">Reservar</a></div>
+          <p class="price">$35 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%3A%20Degradado%20/%20fade%20%28%2435%2C%20precio%20demo%29.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Reservar Degradado / fade por WhatsApp">Reservar</a>
         </article>
         <article class="service">
           <div><h3>Corte + barba</h3><p>El servicio completo: corte, arreglo de barba y toalla caliente. 70 min aprox.</p></div>
-          <div class="svc-side"><p class="price">$50 <span>USD · demo</span></p>
-          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%3A%20Corte%20%2B%20barba%20%28%2450%2C%20precio%20demo%29.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Reservar Corte + barba por WhatsApp">Reservar</a></div>
+          <p class="price">$50 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%3A%20Corte%20%2B%20barba%20%28%2450%2C%20precio%20demo%29.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Reservar Corte + barba por WhatsApp">Reservar</a>
         </article>
         <article class="service">
           <div><h3>Arreglo de barba</h3><p>Perfilado, navaja y acabado con producto. 30 min aprox.</p></div>
-          <div class="svc-side"><p class="price">$25 <span>USD · demo</span></p>
-          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%3A%20Arreglo%20de%20barba%20%28%2425%2C%20precio%20demo%29.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Reservar Arreglo de barba por WhatsApp">Reservar</a></div>
+          <p class="price">$25 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%3A%20Arreglo%20de%20barba%20%28%2425%2C%20precio%20demo%29.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Reservar Arreglo de barba por WhatsApp">Reservar</a>
         </article>
         <article class="service">
           <div><h3>Diseño / freestyle</h3><p>Líneas y diseño según la foto que traigas. 60 min aprox.</p></div>
-          <div class="svc-side"><p class="price">$45 <span>USD · demo</span></p>
-          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%3A%20Dise%C3%B1o%20/%20freestyle%20%28%2445%2C%20precio%20demo%29.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Reservar Diseño / freestyle por WhatsApp">Reservar</a></div>
+          <p class="price">$45 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%3A%20Dise%C3%B1o%20/%20freestyle%20%28%2445%2C%20precio%20demo%29.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Reservar Diseño / freestyle por WhatsApp">Reservar</a>
         </article>
         <article class="service">
           <div><h3>Corte infantil</h3><p>Para menores de 12 años, con paciencia. 30 min aprox.</p></div>
-          <div class="svc-side"><p class="price">$25 <span>USD · demo</span></p>
-          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%3A%20Corte%20infantil%20%28%2425%2C%20precio%20demo%29.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Reservar Corte infantil por WhatsApp">Reservar</a></div>
+          <p class="price">$25 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20reservar%3A%20Corte%20infantil%20%28%2425%2C%20precio%20demo%29.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Reservar Corte infantil por WhatsApp">Reservar</a>
         </article>
   </section>
   <section aria-labelledby="h-horarios">
